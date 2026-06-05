@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">balneario</string>
+    <string name="imgOfClient">IMG Of Client</string>
+
+
+    <string name="licensePlate">license plate</string>
+    <string name="position">Position</string>
+
+    <string name="nameClient">Name Client</string>
+    <string name="cuilOfClient">CUIL Of Client</string>
+    <string name="entryTimestamp">Entry Timestamp</string>
+    <string name="endOfStay">End Of Stay</string>
+    <string name="tentNumber">Tent Number</string>
+
+    <string name="alreadyHasPosition">Ya Tiene Posicion</string>
+    <string name="noFreePositions">No Hay Posiciones Libres</string>
+
+    <string name="getPosition">Obtener Posicion</string>
+</resources>

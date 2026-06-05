@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".InfoUser">
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/nav"
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintGuide_percent="0.07"/>
+    <ImageView
+        android:id="@+id/profilePicture"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        app:layout_constraintBottom_toTopOf="@+id/sectionCars"
+        app:layout_constraintEnd_toStartOf="@+id/textDataClient"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/nav"
+        app:layout_constraintHorizontal_chainStyle="spread_inside"
+        android:layout_margin="15dp"
+        android:contentDescription="@string/imgOfClient"
+        android:background="@color/teal_200"/>
+
+    <LinearLayout
+        android:id="@+id/textDataClient"
+        android:orientation="vertical"
+        android:layout_width="0dp"
+        android:layout_height="150dp"
+
+        app:layout_constraintBottom_toTopOf="@+id/sectionCars"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/profilePicture"
+        app:layout_constraintTop_toBottomOf="@+id/nav"
+        android:layout_marginTop="15dp"
+        android:layout_marginEnd="15dp"
+        android:layout_marginStart="5dp"
+        android:layout_marginBottom="15dp">
+
+        <TextView
+            android:id="@+id/nameClient"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1.5"
+            android:textSize="25sp"
+            android:text="@string/nameClient"
+            android:gravity="start|center_vertical"
+            android:textColor="@color/textColor"/>
+
+        <TextView
+            android:id="@+id/cuilOfClient"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:textSize="20sp"
+            android:text="@string/cuilOfClient"
+            android:gravity="start|center_vertical"
+            android:textColor="@color/textColor"/>
+
+        <TextView
+            android:id="@+id/entryTimestamp"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:textSize="16sp"
+            android:text="@string/entryTimestamp"
+            android:gravity="start|center_vertical"
+            android:textColor="@color/textColor"/>
+
+        <TextView
+            android:id="@+id/endOfStay"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:textSize="16sp"
+            android:text="@string/endOfStay"
+            android:gravity="start|center_vertical"
+            android:textColor="@color/textColor"/>
+        <TextView
+            android:id="@+id/tentNumber"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:textSize="16sp"
+            android:text="@string/tentNumber"
+            android:gravity="start|center_vertical"
+            android:textColor="@color/textColor"/>
+
+    </LinearLayout>
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/sectionCars"
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintGuide_percent="0.34"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toBottomOf="@+id/sectionCars"
+        app:layout_constraintBottom_toTopOf="@+id/footer"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/footer"
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintGuide_percent="0.93"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

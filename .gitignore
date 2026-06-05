@@ -1,0 +1,33 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Local configuration
+local.properties
+*.iml
+.atl/
+**/.atl/
+
+# Android Studio / IntelliJ
+.idea/
+
+# Android generated files
+captures/
+.externalNativeBuild/
+.cxx/
+app/release/
+*.apk
+*.ap_
+*.aab
+*.dex
+
+# Signing files
+*.jks
+*.keystore
+*.p12
+*.pem
+
+# OS files
+.DS_Store
+Thumbs.db
